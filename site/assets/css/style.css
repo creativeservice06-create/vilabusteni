@@ -555,4 +555,4 @@ button.cal-zi:hover { background: var(--cer); }
 @media (max-width: 720px) {
   .consimt { bottom: 4.75rem; }   /* deasupra barei de jos de pe telefon */
 }
-.subsol-creat { display: block; margin-top: .35rem; font-size: .78rem; } .subsol-creat a { color: #c9dccf; text-decoration: underline; text-underline-offset: 2px; } .subsol-creat a:hover { color: #fff; }
+.subsol-creat { display: inline; font-size: inherit; } .subsol-creat::before { content: "·"; margin: 0 .5rem; } @media (max-width: 640px) { .subsol-creat { display: block; margin-top: .35rem; } .subsol-creat::before { content: none; } } .subsol-creat a { color: #c9dccf; text-decoration: underline; text-underline-offset: 2px; } .subsol-creat a:hover { color: #fff; }
