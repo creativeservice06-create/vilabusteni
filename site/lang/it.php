@@ -113,6 +113,7 @@ return [
     'cookie_detalii' => 'Dettagli',
     'anpc_sal'        => 'ANPC – risoluzione alternativa delle controversie',
     'firma_scurt'     => '%s, codice fiscale %s, n. Registro delle Imprese %s',
+    'creat_de'       => 'Sito realizzato da',
     'contact_rapid'   => 'Contatto rapido',
     'suna'            => 'Chiama',
     'legal_doar_ro'   => 'Questa pagina è disponibile solo in rumeno. Per qualsiasi domanda scriveteci o chiamateci.',

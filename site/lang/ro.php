@@ -126,6 +126,7 @@ return [
     'cookie_detalii' => 'Detalii',
     'anpc_sal'        => 'ANPC – soluționarea alternativă a litigiilor',
     'firma_scurt'     => '%s, CUI %s, Nr. Reg. Com. %s',
+    'creat_de'       => 'Site creat de',
     'contact_rapid'   => 'Contact rapid',
     'suna'            => 'Sună',
     'legal_doar_ro'   => '',

@@ -52,6 +52,7 @@
   </div>
   <p class="subsol-firma">
     © <?= date('Y') ?> <?= e(t('firma_scurt', $setari['firma_marca'], $setari['firma_cui'], $setari['firma_reg_com'])) ?>
+    <span class="subsol-creat"><?= e(t('creat_de')) ?> <a href="https://www.hsmarketing.ro/creare-site/" target="_blank" rel="noopener">Hard Service</a></span>
   </p>
 </footer>
 

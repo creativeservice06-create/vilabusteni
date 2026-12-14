@@ -113,6 +113,7 @@ return [
     'cookie_detalii' => 'Details',
     'anpc_sal'        => 'ANPC – alternative dispute resolution',
     'firma_scurt'     => '%s, Tax ID %s, Trade Register no. %s',
+    'creat_de'       => 'Website by',
     'contact_rapid'   => 'Quick contact',
     'suna'            => 'Call',
     'legal_doar_ro'   => 'This page is available in Romanian only. For any question, please write to us or call us.',

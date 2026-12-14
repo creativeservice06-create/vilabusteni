@@ -113,6 +113,7 @@ return [
     'cookie_detalii' => 'Details',
     'anpc_sal'        => 'ANPC – alternative Streitbeilegung',
     'firma_scurt'     => '%s, Steuer-Nr. %s, Handelsregister-Nr. %s',
+    'creat_de'       => 'Website erstellt von',
     'contact_rapid'   => 'Schnellkontakt',
     'suna'            => 'Anrufen',
     'legal_doar_ro'   => 'Diese Seite ist nur auf Rumänisch verfügbar. Bei Fragen schreiben Sie uns oder rufen Sie uns an.',
