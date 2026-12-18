@@ -75,7 +75,7 @@ return [
     // Parola panoului de administrare NU e aici: se pune în config.php pe server ('admin_parola').
 
     // Tarife și reguli de rezervare
-    'pret_noapte'    => 3000,   // lei / noapte, pentru toată vila
+    'pret_noapte'    => 2900,   // lei / noapte, pentru toată vila
     'minim_nopti'    => 3,
     'max_persoane'   => 6,      // DE VERIFICAT cu proprietarul
     'ora_check_in'   => '15:00',
