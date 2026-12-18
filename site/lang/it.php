@@ -107,7 +107,7 @@ return [
     'termeni'         => 'Termini e condizioni',
     'confidentialitate' => 'Informativa sulla privacy',
     'cookies'         => 'Cookie policy',
-    'cookie_text'    => 'Usiamo i cookie per misurare le visite e migliorare le inserzioni. Il pixel Meta si attiva solo se acconsenti.',
+    'cookie_text'    => 'Usiamo i cookie per misurare le visite e migliorare le inserzioni. Il pixel Meta e il tag Google Ads si attivano solo se acconsenti.',
     'cookie_accepta' => 'Accetto',
     'cookie_refuza'  => 'Rifiuto',
     'cookie_detalii' => 'Dettagli',

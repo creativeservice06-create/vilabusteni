@@ -1,5 +1,5 @@
-// Bannerul de cookie-uri și pixelul Meta.
-// Pixelul se încarcă doar după „Accept”. Decizia se ține minte în browser (localStorage).
+// Bannerul de cookie-uri, pixelul Meta și eticheta Google Ads.
+// Amândouă se încarcă doar după „Accept”. Decizia se ține minte în browser (localStorage).
 (function () {
   var CHEIE = 'vr_consimt';
   var pixel = window.VR_PIXEL || '';
@@ -22,11 +22,42 @@
     window.fbq('track', 'PageView');
   }
 
+  // Eticheta Google Ads (gtag.js), tot doar după consimțământ
+  var gads = window.VR_GADS || null;
+  var gPornit = false;
+  function porneșteGoogle() {
+    if (gPornit || !gads || !gads.id) return;
+    gPornit = true;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('consent', 'default', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted' });
+    window.gtag('js', new Date());
+    window.gtag('config', gads.id);
+    var t = document.createElement('script'); t.async = true;
+    t.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(gads.id);
+    document.head.appendChild(t);
+    // Rezervare trimisă (ordin de plată) sau plătită cu cardul: o singură dată pe cod de rezervare
+    var c = window.VR_CONVERSIE;
+    if (c && gads.rezervare) {
+      window.gtag('event', 'conversion', { send_to: gads.rezervare, value: c.valoare, currency: 'RON', transaction_id: c.id });
+    }
+  }
+
+  function porneșteTot() { porneșteFb(); porneșteGoogle(); }
   function ascunde() { if (banner) banner.hidden = true; }
 
   var stare = citeste();
   if (banner && !stare) banner.hidden = false;
-  if (stare === 'da') porneșteFb();
+  if (stare === 'da') porneșteTot();
+
+  // Click pe telefon sau WhatsApp (oriunde pe site)
+  document.addEventListener('click', function (ev) {
+    var a = ev.target.closest && ev.target.closest('a[href]');
+    if (!a || !gPornit) return;
+    var h = a.getAttribute('href') || '';
+    if (h.indexOf('tel:') === 0 && gads.telefon) window.gtag('event', 'conversion', { send_to: gads.telefon });
+    else if (/^https:\/\/(wa\.me|api\.whatsapp\.com)\//.test(h) && gads.whatsapp) window.gtag('event', 'conversion', { send_to: gads.whatsapp });
+  }, true);
 
   if (banner) {
     banner.querySelectorAll('[data-consimt]').forEach(function (buton) {
@@ -34,7 +65,7 @@
         var v = buton.getAttribute('data-consimt');
         salveaza(v);
         ascunde();
-        if (v === 'da') porneșteFb();
+        if (v === 'da') porneșteTot();
       });
     });
   }

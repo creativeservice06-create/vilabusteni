@@ -48,6 +48,9 @@ $link_telefon = '<a href="tel:' . e($setari['telefon_link']) . '">' . e(telefon(
 <?php if ($trimis): ?>
   <?php /* Rezervarea cu ordin de plată a fost salvată: pixelul o numără aici, la încărcarea paginii, ca să nu se piardă */ ?>
   <script>window.VR_REZERVARE_TRIMISA = <?= $rezultat['metoda'] === 'transfer' ? 'true' : 'false' ?>;</script>
+  <?php if ($rezultat['metoda'] === 'transfer'): ?>
+  <script>window.VR_CONVERSIE = <?= json_encode(['valoare' => (int) $rezultat['total'], 'id' => (string) $rezultat['cod']]) ?>;</script>
+  <?php endif; ?>
 
   <h1><?= e(t('rez_multumim')) ?></h1>
   <div class="mesaj-succes">

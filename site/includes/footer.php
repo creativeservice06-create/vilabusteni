@@ -83,7 +83,8 @@
     <button type="button" class="buton buton-plin" data-consimt="da"><?= e(t('cookie_accepta')) ?></button>
   </div>
 </div>
-<script>window.VR_PIXEL = <?= json_encode((string) ($setari['meta_pixel'] ?? '')) ?>;</script>
-<script src="/assets/js/consimt.js?v=1"></script>
+<script>window.VR_PIXEL = <?= json_encode((string) ($setari['meta_pixel'] ?? '')) ?>;
+window.VR_GADS = <?= json_encode($setari['google_ads'] ?? null) ?>;</script>
+<script src="/assets/js/consimt.js?v=2"></script>
 </body>
 </html>

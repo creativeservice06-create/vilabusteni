@@ -107,7 +107,7 @@ return [
     'termeni'         => 'Allgemeine Geschäftsbedingungen',
     'confidentialitate' => 'Datenschutzerklärung',
     'cookies'         => 'Cookie-Richtlinie',
-    'cookie_text'    => 'Wir verwenden Cookies, um Besuche zu messen und unsere Anzeigen zu verbessern. Das Meta-Pixel läuft nur, wenn du zustimmst.',
+    'cookie_text'    => 'Wir verwenden Cookies, um Besuche zu messen und unsere Anzeigen zu verbessern. Das Meta-Pixel und das Google-Ads-Tag laufen nur, wenn du zustimmst.',
     'cookie_accepta' => 'Akzeptieren',
     'cookie_refuza'  => 'Ablehnen',
     'cookie_detalii' => 'Details',

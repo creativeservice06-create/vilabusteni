@@ -16,5 +16,8 @@ require __DIR__ . '/includes/header.php';
   <p>Folosim pixelul Meta (Facebook), care măsoară vizitele pe site și ne ajută să afișăm reclame relevante.
      Pixelul pornește doar dacă apeși „Accept” în bannerul de cookie-uri. Poți schimba decizia oricând, ștergând
      datele site-ului din browser. Cookie-urile pixelului sunt, de exemplu, <code>_fbp</code> și <code>_fbc</code>.</p>
+  <p>Folosim și eticheta Google Ads (Google Ireland Limited), care ne arată dacă o reclamă Google a adus o rezervare,
+     un apel sau un mesaj pe WhatsApp. Și ea pornește doar după „Accept”. Cookie-urile folosite sunt, de exemplu,
+     <code>_gcl_au</code> și <code>_gcl_aw</code>.</p>
 </section>
 <?php require __DIR__ . '/includes/footer.php'; ?>

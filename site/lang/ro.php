@@ -120,7 +120,7 @@ return [
     'termeni'         => 'Termeni și condiții',
     'confidentialitate' => 'Politica de confidențialitate',
     'cookies'         => 'Politica de cookie-uri',
-    'cookie_text'    => 'Folosim cookie-uri pentru a măsura vizitele și a îmbunătăți reclamele. Pixelul Meta pornește doar dacă ești de acord.',
+    'cookie_text'    => 'Folosim cookie-uri pentru a măsura vizitele și a îmbunătăți reclamele. Pixelul Meta și eticheta Google Ads pornesc doar dacă ești de acord.',
     'cookie_accepta' => 'Accept',
     'cookie_refuza'  => 'Refuz',
     'cookie_detalii' => 'Detalii',

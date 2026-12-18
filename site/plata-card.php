@@ -94,6 +94,9 @@ require __DIR__ . '/includes/header.php';
 $link_telefon = '<a href="tel:' . e($setari['telefon_link']) . '">' . e(telefon()) . '</a>';
 ?>
 
+<?php if ($stare === 'platit'): /* plata cu cardul reușită: conversia Google Ads (dublurile se elimină prin id) */ ?>
+<script>window.VR_CONVERSIE = <?= json_encode(['valoare' => (int) $r['total'], 'id' => (string) $r['cod']]) ?>;</script>
+<?php endif; ?>
 <section class="interior plata-card">
   <h1><?= e($C['h1_' . $stare] ?? $C['titlu']) ?></h1>
 

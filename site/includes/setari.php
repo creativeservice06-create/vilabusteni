@@ -32,6 +32,13 @@ return [
     'notifica_anulare_auto'  => true,   // o rezervare s-a anulat automat (avans neplătit în 48h)
     // Pixelul Meta (Facebook Ads). Se activează doar după acceptul vizitatorului în banner.
     'meta_pixel'             => '1125358963706140',
+    // Google Ads: contul HOROSCOP TRAVEL (462-403-6090). Etichetele sunt ale acțiunilor de conversie din cont.
+    'google_ads'             => [
+        'id'        => 'AW-18591094185',
+        'rezervare' => 'AW-18591094185/rxk2CM2skM8dEKmr9qBF',   // Rezervare trimisa site (valoare = totalul sejurului)
+        'telefon'   => 'AW-18591094185/gWHNCNCskM8dEKmr9qBF',   // Click telefon site
+        'whatsapp'  => 'AW-18591094185/k-L9CNOskM8dEKmr9qBF',   // Click WhatsApp site
+    ],
     // Doar dacă serverul de mail nu răspunde: mailul pleacă de pe adresa site-ului
     'email_expeditor_rezerva' => 'rezervari@vilabusteni.ro',
 
