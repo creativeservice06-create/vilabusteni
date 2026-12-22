@@ -8,7 +8,7 @@ $pagina = 'acasa';
 require __DIR__ . '/includes/header.php';
 
 // Pozele spațiilor (textele lor: 'spatii' în lang/*.php, în aceeași ordine)
-$poze_spatii = ['terasa-vedere.jpg', 'living.jpg', 'sufragerie.jpg', 'dormitor-1.jpg', 'bucatarie.jpg'];
+$poze_spatii = ['terasa-vedere.jpg', 'living-semineu.jpg', 'sufragerie-noua.jpg', 'dormitor-matrimonial.jpg', 'bucatarie-noua.jpg'];
 
 // Iconițele dotărilor (textele: 'dotari' în lang/*.php, în aceeași ordine)
 $iconite_dotari = [
@@ -21,8 +21,10 @@ $iconite_dotari = [
 ];
 
 // Pozele din galerie (descrierile: 'galerie' în lang/*.php, în aceeași ordine)
-$poze_galerie = ['munti-panorama.jpg', 'fatada.jpg', 'terasa-2.jpg', 'living.jpg', 'sufragerie.jpg',
-                 'dormitor-2.jpg', 'dormitor-1.jpg', 'bucatarie.jpg', 'munti-bucegi.jpg'];
+$poze_galerie = ['munti-panorama.jpg', 'fatada.jpg', 'terasa-2.jpg',
+                 'living-semineu.jpg', 'living-vedere-sus.jpg', 'living-fotolii.jpg', 'sufragerie-noua.jpg', 'bucatarie-noua.jpg',
+                 'dormitor-matrimonial.jpg', 'dormitor-2-nou.jpg', 'dormitor-mansarda.jpg', 'mansarda-living.jpg', 'mansarda-birou.jpg',
+                 'baie-dus.jpg', 'baie-albastra.jpg', 'baie-verde.jpg', 'baie-parter.jpg', 'munti-bucegi.jpg'];
 
 // Ce se caută pe Google Maps pentru fiecare obiectiv (textele: 'obiective' în lang/*.php)
 $harta_obiective = ['Cascada Urlătoarea Bușteni', 'Castelul Cantacuzino Bușteni', 'Mănăstirea Caraiman Bușteni',
