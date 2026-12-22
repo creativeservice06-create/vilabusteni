@@ -303,6 +303,14 @@ body.meniu-deschis .limbi summary { color: var(--brad) !important; text-shadow: 
 .marca { flex-wrap: wrap; }
 .marca img { width: 210px; height: auto; flex: none; background: #fff; border-radius: 8px; padding: .55rem .8rem; }
 .marca p { margin: 0; max-width: 16rem; line-height: 1.4; }
+/* Licența de turism a agenției partenere */
+.licenta { display: flex; gap: 1rem; align-items: flex-start; padding: 1rem; margin-top: .2rem; border: 1px solid rgba(255,255,255,.14); border-radius: 8px; text-decoration: none; color: inherit; max-width: 25rem; transition: border-color .2s, background .2s; }
+.licenta:hover, .licenta:focus-visible { border-color: rgba(255,255,255,.35); background: rgba(255,255,255,.04); }
+.licenta img { flex: none; width: 72px; height: auto; border-radius: 3px; box-shadow: 0 2px 10px rgba(0,0,0,.35); background: #fff; }
+.licenta-text { display: flex; flex-direction: column; gap: .3rem; font-size: .86rem; line-height: 1.45; }
+.licenta-text strong { font-family: var(--font-titlu); font-weight: 400; font-size: 1.1rem; color: #fff; }
+.licenta-firma { color: #8fa898; font-size: .8rem; }
+.licenta-vezi { color: #fff; text-decoration: underline; text-underline-offset: 3px; margin-top: .15rem; }
 
 .subsol-contact h2 { font-size: 1.6rem; color: #fff; margin-bottom: 1rem; }
 .contact-lista { list-style: none; margin: 0 0 1.5rem; padding: 0; }

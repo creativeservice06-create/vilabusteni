@@ -13,6 +13,17 @@
         <img src="/assets/images/sigle/enjoy-travel.png" alt="Enjoy Travel" width="260" height="94" loading="lazy">
         <p><?= e(t('marca', $setari['firma_marca'])) ?></p>
       </div>
+      <?php if (!empty($setari['licenta'])): $lic = $setari['licenta']; ?>
+      <a class="licenta" href="<?= e($lic['pdf']) ?>" target="_blank" rel="noopener">
+        <img src="/assets/images/licenta-turism-mic.jpg" alt="<?= e(t('licenta_alt', $lic['numar'])) ?>" width="72" height="103" loading="lazy">
+        <span class="licenta-text">
+          <strong><?= e(t('licenta_titlu')) ?></strong>
+          <span><?= e(t('licenta_text', $lic['agentie'], $lic['numar'], $lic['data'])) ?></span>
+          <span class="licenta-firma"><?= e(t('firma_scurt', $lic['firma'], $lic['cui'], $lic['reg_com'])) ?></span>
+          <span class="licenta-vezi"><?= e(t('licenta_vezi')) ?></span>
+        </span>
+      </a>
+      <?php endif; ?>
     </div>
 
     <!-- Toate datele de contact -->
@@ -51,7 +62,7 @@
     </a>
   </div>
   <p class="subsol-firma">
-    © <?= date('Y') ?> <?= e(t('firma_scurt', $setari['firma_marca'], $setari['firma_cui'], $setari['firma_reg_com'])) ?>
+    © <?= date('Y') ?> <?= e(t('firma_scurt', $setari['firma_nume'], $setari['firma_cui'], $setari['firma_reg_com'])) ?>
     <span class="subsol-creat"><?= e(t('creat_de')) ?> <a href="https://www.hsmarketing.ro/creare-site/" target="_blank" rel="noopener">Hard Service</a></span>
   </p>
 </footer>

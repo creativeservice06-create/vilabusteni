@@ -106,6 +106,10 @@ return [
 
     'sigla_alt'       => 'Vila Rândunica, Poiana Țapului, Bușteni',
     'marca'           => 'Vila Rândunica è un marchio di %s.',
+    'licenta_titlu'   => 'Licenza di turismo',
+    'licenta_text'    => 'L’agenzia di viaggi partner %s è titolare della licenza di turismo n. %s del %s, rilasciata dal Ministero dell’Economia, dell’Imprenditoria e del Turismo della Romania.',
+    'licenta_vezi'    => 'Vedi la licenza (PDF)',
+    'licenta_alt'     => 'Licenza di turismo n. %s',
     'contact'         => 'Contatti',
     'telefon'         => 'Telefono',
     'whatsapp'        => 'WhatsApp',

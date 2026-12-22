@@ -47,6 +47,17 @@ return [
     'firma_marca'    => 'Enjoy Travel',
     'firma_cui'      => '49488410',
     'firma_reg_com'  => 'J40/1696/2024',
+    // Agenția de turism parteneră și licența ei (PDF în assets/docs)
+    'licenta' => [
+        'agentie' => 'Enjoy Travel',
+        'firma'   => 'Actual Enterprise S.R.L.',
+        'cui'     => '49109737',
+        'reg_com' => 'J40/21480/2023',
+        'numar'   => '3060',
+        'data'    => '17.07.2024',
+        'tip'     => 'organizatoare',
+        'pdf'     => '/assets/docs/licenta-turism-enjoy-travel.pdf',
+    ],
     'firma_sediu'    => 'București, Sector 4, Str. Concordiei nr. 7, camera 4',
 
     // Rețele sociale – un link gol ("") nu apare pe site
