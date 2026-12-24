@@ -12,10 +12,15 @@ $poze_spatii = ['terasa-vedere.jpg', 'living-semineu.jpg', 'sufragerie-noua.jpg'
 
 // Iconițele dotărilor (textele: 'dotari' în lang/*.php, în aceeași ordine)
 $iconite_dotari = [
+    '<path d="M3 19v-8h18v8M3 15h18M6 11V7h5v4M13 11V7h5v4"/>',
+    '<path d="M3 20h18M5 20V11l7-7 7 7v9M10 20v-5h4v5M12 8.5v.5"/>',
+    '<path d="M4 12h16v3a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4zM6 12V6a2 2 0 0 1 4 0M7 19l-1 2M17 19l1 2"/>',
+    '<path d="M4 20h16M6 20V9h12v11M9 9V5h6v4"/>',
+    '<path d="M5 10h14a7 7 0 0 1-14 0zM8 17l-2 4M16 17l2 4M9 6c0-1 1-1 1-2M12 6c0-1 1-1 1-2M15 6c0-1 1-1 1-2"/>',
     '<path d="M3 21V9l9-6 9 6v12h-6v-7H9v7z"/>',
+    '<path d="M5 3h14v18H5zM10 16V8h3a2.5 2.5 0 0 1 0 5h-3"/>',
     '<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',
     '<path d="M12 22c4 0 7-3 7-7 0-4-3-6-4-10-1 3-3 4-3 4S11 5 9 2C9 7 5 10 5 15c0 4 3 7 7 7z"/>',
-    '<path d="M4 20h16M6 20V9h12v11M9 9V5h6v4"/>',
     '<path d="M5 20h14M7 20V4h10v16M10 8h4M10 12h4M10 16h4"/>',
     '<path d="m2 18 6-9 4 5 3-3 7 7z"/>',
 ];
