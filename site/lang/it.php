@@ -46,7 +46,7 @@ return [
         ['La cucina', 'Cucina nuova: piano cottura a gas, forno e tutto il necessario per cucinare.'],
     ],
     'dotari'          => [
-        '3 camere da letto, per un totale di 6 persone',
+        '3 camere da letto per 6 persone (in totale 10 persone)',
         'Mansarda arredata per 4 persone',
         'Bagno privato',
         'Cucina completamente attrezzata per preparare e consumare i pasti in autonomia',

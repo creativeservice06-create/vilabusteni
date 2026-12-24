@@ -95,7 +95,7 @@ return [
     // Tarife și reguli de rezervare
     'pret_noapte'    => 2900,   // lei / noapte, pentru toată vila
     'minim_nopti'    => 3,
-    'max_persoane'   => 6,      // DE VERIFICAT cu proprietarul
+    'max_persoane'   => 10,     // 6 in cele 3 dormitoare + 4 la mansarda (confirmat de proprietar)
     'ora_check_in'   => '15:00',
     'ora_check_out'  => '11:00',
 ];

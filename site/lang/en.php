@@ -46,7 +46,7 @@ return [
         ['The kitchen', 'A new kitchen: gas hob, oven and everything you need to cook.'],
     ],
     'dotari'          => [
-        '3 bedrooms, sleeping 6 guests in total',
+        '3 bedrooms sleeping 6 (10 guests in total)',
         'Furnished attic sleeping 4 guests',
         'Private bathroom',
         'Fully equipped kitchen for cooking and dining in',

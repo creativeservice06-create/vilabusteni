@@ -46,7 +46,7 @@ return [
         ['Die Küche', 'Neue Küche: Gasherd, Backofen und alles, was man zum Kochen braucht.'],
     ],
     'dotari'          => [
-        '3 Schlafzimmer für insgesamt 6 Personen',
+        '3 Schlafzimmer für 6 Personen (insgesamt 10 Personen)',
         'Ausgebautes Dachgeschoss für 4 Personen',
         'Eigenes Bad',
         'Voll ausgestattete Küche für Selbstversorger',

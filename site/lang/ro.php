@@ -54,7 +54,7 @@ return [
         ['Bucătăria', 'Bucătărie nouă: plită pe gaz, cuptor și tot ce trebuie pentru gătit.'],
     ],
     'dotari'          => [   // în ordinea iconițelor din index.php
-        '3 dormitoare, cu o capacitate totală de 6 persoane',
+        '3 dormitoare pentru 6 persoane (capacitate totală: 10 persoane)',
         'Mansardă amenajată pentru cazarea a 4 persoane',
         'Baie proprie',
         'Bucătărie complet utilată, pentru pregătirea și servirea meselor în regim propriu',
